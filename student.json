@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Harsh",
+    "age": 21,
+    "course": "Node.js"
+  },
+  {
+    "id": 2,
+    "name": "Harsh",
+    "age": 21,
+    "course": "Node.js"
+  },
+  {
+    "id": 3,
+    "name": "Harsh",
+    "age": 21,
+    "course": "Node.js"
+  },
+  {
+    "id": 4,
+    "name": "Aman",
+    "age": 18,
+    "course": "React"
+  },
+  {
+    "id": 5,
+    "name": "Rahul",
+    "age": 25,
+    "course": "Java"
+  }
+]
